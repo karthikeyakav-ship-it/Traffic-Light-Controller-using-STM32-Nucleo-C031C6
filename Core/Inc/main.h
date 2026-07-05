@@ -1,0 +1,116 @@
+/* USER CODE BEGIN Header */
+/**
+ ******************************************************************************
+ * @file           : main.h
+ * @brief          : Header for main.c file.
+ *                   This file contains the common defines of the application.
+ ******************************************************************************
+ * @attention
+ *
+ * Copyright (c) 2026 STMicroelectronics.
+ * All rights reserved.
+ *
+ * This software is licensed under terms that can be found in the LICENSE file
+ * in the root directory of this software component.
+ * If no LICENSE file comes with this software, it is provided AS-IS.
+ *
+ ******************************************************************************
+ */
+/* USER CODE END Header */
+
+/* Define to prevent recursive inclusion -------------------------------------*/
+#ifndef __MAIN_H
+#define __MAIN_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/* Includes ------------------------------------------------------------------*/
+#include "stm32c0xx_hal.h"
+
+/* Private includes ----------------------------------------------------------*/
+/* USER CODE BEGIN Includes */
+
+/* USER CODE END Includes */
+
+/* Exported types ------------------------------------------------------------*/
+/* USER CODE BEGIN ET */
+
+/* USER CODE END ET */
+
+/* Exported constants --------------------------------------------------------*/
+/* USER CODE BEGIN EC */
+
+/* USER CODE END EC */
+
+/* Exported macro ------------------------------------------------------------*/
+/* USER CODE BEGIN EM */
+
+/* USER CODE END EM */
+
+/* Exported functions prototypes ---------------------------------------------*/
+void Error_Handler(void);
+
+/* USER CODE BEGIN EFP */
+
+/* USER CODE END EFP */
+
+/* Private defines -----------------------------------------------------------*/
+#define User_Button_Pin GPIO_PIN_13
+#define User_Button_GPIO_Port GPIOC
+#define User_Button_EXTI_IRQn EXTI4_15_IRQn
+#define RCC_OSCX_IN_Pin GPIO_PIN_14
+#define RCC_OSCX_IN_GPIO_Port GPIOC
+#define RCC_OSCX_OUT_Pin GPIO_PIN_15
+#define RCC_OSCX_OUT_GPIO_Port GPIOC
+#define RCC_OSC_IN_Pin GPIO_PIN_0
+#define RCC_OSC_IN_GPIO_Port GPIOF
+#define RCC_OSC_OUT_Pin GPIO_PIN_1
+#define RCC_OSC_OUT_GPIO_Port GPIOF
+#define VCP_USART2_TX_Pin GPIO_PIN_2
+#define VCP_USART2_TX_GPIO_Port GPIOA
+#define VCP_USART2_RX_Pin GPIO_PIN_3
+#define VCP_USART2_RX_GPIO_Port GPIOA
+#define DEBUG_SWDIO_Pin GPIO_PIN_13
+#define DEBUG_SWDIO_GPIO_Port GPIOA
+#define DEBUG_SWCLK_Pin GPIO_PIN_14
+#define DEBUG_SWCLK_GPIO_Port GPIOA
+
+/* USER CODE BEGIN Private defines */
+
+#define NORTH_RED_Pin GPIO_PIN_2
+#define NORTH_RED_GPIO_Port GPIOA
+#define NORTH_YELLOW_Pin GPIO_PIN_5
+#define NORTH_YELLOW_GPIO_Port GPIOA
+#define NORTH_GREEN_Pin GPIO_PIN_6
+#define NORTH_GREEN_GPIO_Port GPIOA
+
+#define SOUTH_RED_Pin GPIO_PIN_3
+#define SOUTH_RED_GPIO_Port GPIOA
+#define SOUTH_YELLOW_Pin GPIO_PIN_15
+#define SOUTH_YELLOW_GPIO_Port GPIOA
+#define SOUTH_GREEN_Pin GPIO_PIN_9
+#define SOUTH_GREEN_GPIO_Port GPIOA
+
+#define EAST_RED_Pin GPIO_PIN_8
+#define EAST_RED_GPIO_Port GPIOA
+#define EAST_YELLOW_Pin GPIO_PIN_7
+#define EAST_YELLOW_GPIO_Port GPIOA
+#define EAST_GREEN_Pin GPIO_PIN_10
+#define EAST_GREEN_GPIO_Port GPIOA
+
+#define WEST_RED_Pin GPIO_PIN_11
+#define WEST_RED_GPIO_Port GPIOA
+#define WEST_YELLOW_Pin GPIO_PIN_1
+#define WEST_YELLOW_GPIO_Port GPIOA
+#define WEST_GREEN_Pin GPIO_PIN_0
+#define WEST_GREEN_GPIO_Port GPIOA
+
+/* USER CODE END Private defines */
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __MAIN_H */
